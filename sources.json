@@ -102,7 +102,6 @@
   "dawn",
   "green-hills",
   "surf",
-  "new-york",
   "fireworks",
   "atacama",
   "desert",
@@ -933,23 +932,6 @@
    "terms": "CC BY 3.0",
    "page": "https://archive.org/details/BaselRhineIn4KCCBYNatureClip",
    "when": "day"
-  },
-  {
-   "id": "new-york",
-   "group": "city",
-   "name": {
-    "en": "New York at night",
-    "de": "New York bei Nacht",
-    "ru": "Ночной Нью-Йорк"
-   },
-   "source": "https://archive.org/download/NycTrafficTimeLapse/NycTrafficH264.mp4",
-   "at": 0,
-   "take": 8,
-   "credit": "Jeffrey Beach, Beachfront",
-   "terms": "CC BY 3.0",
-   "page": "https://archive.org/details/NycTrafficTimeLapse",
-   "when": "night",
-   "hd": true
   },
   {
    "id": "christmas",
