@@ -1,0 +1,72 @@
+name: films
+on:
+  push:
+    branches: [main]
+    paths: [sources.json, make.sh, list.sh, .github/workflows/films.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: films
+  cancel-in-progress: true
+jobs:
+  names:
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.ids.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ids
+        run: echo "ids=$(jq -c '[.films[].id]' sources.json)" >> "$GITHUB_OUTPUT"
+  film:
+    needs: names
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.names.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: kept
+        uses: actions/cache@v4
+        with:
+          path: out
+          key: film-${{ matrix.id }}-${{ hashFiles('make.sh') }}-${{ github.run_id }}
+          restore-keys: film-${{ matrix.id }}-${{ hashFiles('make.sh') }}-
+      - name: make it, unless it stands as its source asks
+        run: |
+          want=$(jq -c --arg id '${{ matrix.id }}' '.films[] | select(.id == $id) | [.source,.at,.take,.slow,.crop,.tone,.repeats]' sources.json | sha256sum | cut -c1-16)
+          if [ "$(cat out/made 2>/dev/null)" = "$want" ]; then echo kept; exit 0; fi
+          sudo apt-get update -qq && sudo apt-get install -yqq ffmpeg > /dev/null
+          rm -rf out && ./make.sh '${{ matrix.id }}' && echo "$want" > out/made
+      - run: cat out/*.txt | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: film-${{ matrix.id }}
+          path: out
+          retention-days: 7
+          compression-level: 0
+  stream:
+    needs: film
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: made
+          pattern: film-*
+          merge-multiple: true
+      - run: ./list.sh
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: pages
+        uses: actions/deploy-pages@v4

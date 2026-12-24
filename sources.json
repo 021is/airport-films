@@ -1,0 +1,229 @@
+{
+ "groups": [
+  {
+   "id": "earth",
+   "name": {
+    "en": "Earth",
+    "de": "Erde",
+    "ru": "Земля"
+   }
+  },
+  {
+   "id": "sky",
+   "name": {
+    "en": "Sky and stars",
+    "de": "Himmel und Sterne",
+    "ru": "Небо и звёзды"
+   }
+  }
+ ],
+ "films": [
+  {
+   "id": "earth",
+   "group": "earth",
+   "name": {
+    "en": "Earth",
+    "de": "Erde",
+    "ru": "Земля"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~orig.mp4",
+   "at": 2930,
+   "take": 72,
+   "crop": "iw:ih-140",
+   "repeats": true,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2021m000138",
+   "when": "day"
+  },
+  {
+   "id": "clouds",
+   "group": "earth",
+   "name": {
+    "en": "Over the clouds",
+    "de": "Über den Wolken",
+    "ru": "Над облаками"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~orig.mp4",
+   "at": 688,
+   "take": 56,
+   "crop": "iw:ih-140",
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2021m000138",
+   "when": "day"
+  },
+  {
+   "id": "lagoon",
+   "group": "earth",
+   "name": {
+    "en": "Lagoons",
+    "de": "Lagunen",
+    "ru": "Лагуны"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~orig.mp4",
+   "at": 803,
+   "take": 50,
+   "crop": "iw:ih-140",
+   "repeats": true,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2021m000138",
+   "when": "day"
+  },
+  {
+   "id": "desert",
+   "group": "earth",
+   "name": {
+    "en": "Red desert",
+    "de": "Rote Wüste",
+    "ru": "Красная пустыня"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition~orig.mp4",
+   "at": 590,
+   "take": 30,
+   "slow": 2,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2023m000111",
+   "when": "day"
+  },
+  {
+   "id": "islands",
+   "group": "earth",
+   "name": {
+    "en": "Islands",
+    "de": "Inseln",
+    "ru": "Острова"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition~orig.mp4",
+   "at": 624,
+   "take": 26,
+   "slow": 2,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2023m000111",
+   "when": "day"
+  },
+  {
+   "id": "cyclone",
+   "group": "earth",
+   "name": {
+    "en": "Cyclone",
+    "de": "Wirbelsturm",
+    "ru": "Циклон"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
+   "at": 2076,
+   "take": 14,
+   "slow": 3,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2022m000172",
+   "when": "day"
+  },
+  {
+   "id": "cities",
+   "group": "earth",
+   "name": {
+    "en": "Cities at night",
+    "de": "Städte bei Nacht",
+    "ru": "Города ночью"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition~orig.mp4",
+   "at": 2316,
+   "take": 22,
+   "slow": 2.5,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2023m000111",
+   "when": "night"
+  },
+  {
+   "id": "nile",
+   "group": "earth",
+   "name": {
+    "en": "Nile at night",
+    "de": "Nil bei Nacht",
+    "ru": "Нил ночью"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition~orig.mp4",
+   "at": 2896,
+   "take": 26,
+   "slow": 2,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2023m000111",
+   "when": "night"
+  },
+  {
+   "id": "aurora",
+   "group": "earth",
+   "name": {
+    "en": "Aurora",
+    "de": "Polarlicht",
+    "ru": "Полярное сияние"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
+   "at": 2824,
+   "take": 20,
+   "slow": 2.5,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2022m000172",
+   "when": "night"
+  },
+  {
+   "id": "sunrise",
+   "group": "earth",
+   "name": {
+    "en": "Sunrise in space",
+    "de": "Sonnenaufgang im All",
+    "ru": "Восход в космосе"
+   },
+   "source": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
+   "at": 2952,
+   "take": 16,
+   "slow": 3,
+   "credit": "NASA",
+   "terms": "Public domain",
+   "page": "https://images.nasa.gov/details/jsc2022m000172",
+   "when": "night"
+  },
+  {
+   "id": "milkyway",
+   "group": "sky",
+   "name": {
+    "en": "Milky Way",
+    "de": "Milchstraße",
+    "ru": "Млечный Путь"
+   },
+   "source": "https://cdn.eso.org/videos/ultra_hd/uhd_yb_paranal_01.mp4",
+   "at": 0,
+   "take": 7.6,
+   "slow": 6,
+   "credit": "ESO/B. Tafreshi",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/uhd_yb_paranal_01/",
+   "when": "night"
+  },
+  {
+   "id": "cloudsea",
+   "group": "sky",
+   "name": {
+    "en": "Sea of clouds",
+    "de": "Wolkenmeer",
+    "ru": "Море облаков"
+   },
+   "source": "https://cdn.eso.org/videos/ultra_hd/pao-sunsetclouds.mp4",
+   "at": 0,
+   "take": 9.5,
+   "slow": 5,
+   "tone": "eq=saturation=0.72:gamma=0.96",
+   "credit": "ESO/B. Tafreshi",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/pao-sunsetclouds/",
+   "when": "night"
+  }
+ ]
+}
