@@ -543,7 +543,8 @@
    "terms": "CC BY 3.0",
    "page": "https://archive.org/details/SunsetWavesWideShot",
    "when": "night",
-   "hd": true
+   "hd": true,
+   "repeats": true
   },
   {
    "id": "golden-shore",
@@ -560,7 +561,8 @@
    "terms": "CC BY 3.0",
    "page": "https://archive.org/details/SunsetWavesMediumShot",
    "when": "both",
-   "hd": true
+   "hd": true,
+   "repeats": true
   },
   {
    "id": "storm-wall",
@@ -673,12 +675,13 @@
    },
    "source": "https://archive.org/download/MorningMountainStormClouds_Free_Footage/Morning%20Storm%20H264.mp4",
    "at": 0,
-   "take": 29,
+   "take": 24,
    "credit": "Jeffrey Beach, Beachfront",
    "terms": "CC BY 3.0",
    "page": "https://archive.org/details/MorningMountainStormClouds_Free_Footage",
    "when": "both",
-   "hd": true
+   "hd": true,
+   "slow": 2
   },
   {
    "id": "mountain-lake",
@@ -842,7 +845,7 @@
     "ru": "Лебедь на озере"
    },
    "source": "https://archive.org/download/SwanLakeCCBYNatureClip/Swan%20Lake%20CC-BY%20NatureClip.mp4",
-   "at": 1,
+   "at": 1.4,
    "take": 34,
    "credit": "NatureClip",
    "terms": "CC BY 3.0",
@@ -865,7 +868,8 @@
    "terms": "CC BY 3.0",
    "page": "https://archive.org/details/FreeSwanStockFootage",
    "when": "day",
-   "hd": true
+   "hd": true,
+   "repeats": true
   },
   {
    "id": "koi",
@@ -877,7 +881,7 @@
    },
    "source": "https://archive.org/download/4kfreestockfootagegiantcarpfishorangeblackwhite/4k%20free%20stock%20footage%20giant%20carp%20fish%2C%20orange%2C%20black%2C%20white.mp4",
    "at": 32,
-   "take": 17,
+   "take": 16.3,
    "credit": "Mário J.R. Matos",
    "terms": "CC BY 4.0",
    "page": "https://archive.org/details/4kfreestockfootagegiantcarpfishorangeblackwhite",
