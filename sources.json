@@ -83,7 +83,6 @@
   "milkyway",
   "wolves",
   "clouds",
-  "christmas",
   "venice",
   "gulls",
   "rain",
@@ -113,9 +112,7 @@
   "sunny-trees",
   "golden-shore",
   "green-light",
-  "river",
-  "cloudsea",
-  "drops"
+  "river"
  ],
  "films": [
   {
@@ -305,24 +302,6 @@
    "credit": "ESO/B. Tafreshi",
    "terms": "CC BY 4.0",
    "page": "https://www.eso.org/public/videos/uhd_yb_paranal_01/",
-   "when": "night"
-  },
-  {
-   "id": "cloudsea",
-   "group": "sky",
-   "name": {
-    "en": "Sea of clouds",
-    "de": "Wolkenmeer",
-    "ru": "Море облаков"
-   },
-   "source": "https://cdn.eso.org/videos/ultra_hd/pao-sunsetclouds.mp4",
-   "at": 0,
-   "take": 9.5,
-   "slow": 5,
-   "tone": "eq=saturation=0.72:gamma=0.96",
-   "credit": "ESO/B. Tafreshi",
-   "terms": "CC BY 4.0",
-   "page": "https://www.eso.org/public/videos/pao-sunsetclouds/",
    "when": "night"
   },
   {
@@ -649,23 +628,6 @@
    "when": "day"
   },
   {
-   "id": "drops",
-   "group": "weather",
-   "name": {
-    "en": "Turquoise drops",
-    "de": "Türkise Tropfen",
-    "ru": "Бирюзовые капли"
-   },
-   "source": "https://archive.org/download/Water_01_3820x2160_ProRes422HQ/Water_01_3820x2160_ProRes422HQ.mov",
-   "at": 0,
-   "take": 11.5,
-   "credit": "Frederick Tschernutter",
-   "terms": "CC BY 3.0",
-   "page": "https://archive.org/details/Water_01_3820x2160_ProRes422HQ",
-   "when": "day",
-   "crop": "iw-32:ih-18"
-  },
-  {
    "id": "storm-lake",
    "group": "woods",
    "name": {
@@ -936,22 +898,6 @@
    "terms": "CC BY 3.0",
    "page": "https://archive.org/details/BaselRhineIn4KCCBYNatureClip",
    "when": "day"
-  },
-  {
-   "id": "christmas",
-   "group": "lights",
-   "name": {
-    "en": "Christmas lights",
-    "de": "Weihnachtslichter",
-    "ru": "Рождественские огни"
-   },
-   "source": "https://archive.org/download/mariojrmatoschristmaslightsinandoutoffocus/mariojrmatos%20christmas%20lights%20in%20and%20out%20of%20focus.mp4",
-   "at": 571,
-   "take": 60,
-   "credit": "Mário J.R. Matos",
-   "terms": "CC BY 4.0",
-   "page": "https://archive.org/details/mariojrmatoschristmaslightsinandoutoffocus",
-   "when": "night"
   },
   {
    "id": "fireworks",
