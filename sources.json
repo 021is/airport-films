@@ -23,6 +23,54 @@
     "de": "Wüste und Berge",
     "ru": "Пустыня и горы"
    }
+  },
+  {
+   "id": "sea",
+   "name": {
+    "en": "Sea",
+    "de": "Meer",
+    "ru": "Море"
+   }
+  },
+  {
+   "id": "woods",
+   "name": {
+    "en": "Forest and lakes",
+    "de": "Wald und Seen",
+    "ru": "Лес и озёра"
+   }
+  },
+  {
+   "id": "animals",
+   "name": {
+    "en": "Animals",
+    "de": "Tiere",
+    "ru": "Животные"
+   }
+  },
+  {
+   "id": "weather",
+   "name": {
+    "en": "Rain and mist",
+    "de": "Regen und Nebel",
+    "ru": "Дождь и туман"
+   }
+  },
+  {
+   "id": "city",
+   "name": {
+    "en": "Cities",
+    "de": "Städte",
+    "ru": "Города"
+   }
+  },
+  {
+   "id": "lights",
+   "name": {
+    "en": "Lights and fire",
+    "de": "Lichter und Feuer",
+    "ru": "Огни"
+   }
   }
  ],
  "films": [
@@ -334,6 +382,595 @@
    "credit": "ESO/Y. Beletsky, C. Malin, B. Tafreshi",
    "terms": "CC BY 4.0",
    "page": "https://www.eso.org/public/videos/uhd_timelapse_compil/"
+  },
+  {
+   "id": "surf",
+   "group": "sea",
+   "name": {
+    "en": "Blue surf",
+    "de": "Blaue Brandung",
+    "ru": "Синий прибой"
+   },
+   "source": "https://archive.org/download/SeaWaves001/Sea_Waves_01_4K.mp4",
+   "at": 1,
+   "take": 100,
+   "credit": "Vincent Wolf",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/SeaWaves001",
+   "when": "day",
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "evening-waves",
+   "group": "sea",
+   "name": {
+    "en": "Evening waves",
+    "de": "Wellen am Abend",
+    "ru": "Вечерние волны"
+   },
+   "source": "https://archive.org/download/seawaves4kfreestockfootagemariojrmatos/sea%20waves%204k%20free%20stock%20footage%20mariojrmatos.mp4",
+   "at": 170,
+   "take": 100,
+   "credit": "Mário J.R. Matos",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/seawaves4kfreestockfootagemariojrmatos",
+   "when": "both"
+  },
+  {
+   "id": "breakers",
+   "group": "sea",
+   "name": {
+    "en": "Breakers",
+    "de": "Brecher",
+    "ru": "Буруны"
+   },
+   "source": "https://archive.org/download/seawaves4kfreestockfootagemariojrmatos/sea%20waves%204k%20free%20stock%20footage%20mariojrmatos.mp4",
+   "at": 332,
+   "take": 100,
+   "credit": "Mário J.R. Matos",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/seawaves4kfreestockfootagemariojrmatos",
+   "when": "day"
+  },
+  {
+   "id": "gulls",
+   "group": "sea",
+   "name": {
+    "en": "Gulls taking off",
+    "de": "Möwen fliegen auf",
+    "ru": "Чайки взлетают"
+   },
+   "source": "https://archive.org/download/Seagulls_01_3820x2160_ProRes422HQ/Seagulls_01_3820x2160_ProRes422HQ.mov",
+   "at": 0,
+   "take": 22.5,
+   "credit": "Vincent Wolf",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/Seagulls_01_3820x2160_ProRes422HQ",
+   "when": "day",
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "coast",
+   "group": "sea",
+   "name": {
+    "en": "Along the coast",
+    "de": "Die Küste entlang",
+    "ru": "Вдоль берега"
+   },
+   "source": "https://archive.org/download/4-k-30-ultra-hd-free-drone-stock-footage/4K30%20Ultra%20HD%20Free%20Drone%20Stock%20Footage.mov",
+   "at": 0,
+   "take": 59,
+   "credit": "AeroFlix 4D",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/4-k-30-ultra-hd-free-drone-stock-footage",
+   "when": "day",
+   "tone": "eq=contrast=1.18:saturation=1.45:gamma=0.95"
+  },
+  {
+   "id": "beach-sky",
+   "group": "sea",
+   "name": {
+    "en": "Sky over the beach",
+    "de": "Himmel über dem Strand",
+    "ru": "Небо над пляжем"
+   },
+   "source": "https://archive.org/download/Timelapse_Beach01/Timelaspse_beach01_4k.mp4",
+   "at": 0,
+   "take": 10.8,
+   "credit": "Vincent Wolf",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/Timelapse_Beach01",
+   "when": "day",
+   "slow": 3,
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "sun-behind-trees",
+   "group": "sea",
+   "name": {
+    "en": "Last light on the water",
+    "de": "Letztes Licht am Wasser",
+    "ru": "Последний свет"
+   },
+   "source": "https://archive.org/download/SunsetWavesWideShot/SunsetWavesWideH264.mp4",
+   "at": 0,
+   "take": 63,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/SunsetWavesWideShot",
+   "when": "night",
+   "hd": true
+  },
+  {
+   "id": "golden-shore",
+   "group": "sea",
+   "name": {
+    "en": "Golden shore",
+    "de": "Goldenes Ufer",
+    "ru": "Золотой берег"
+   },
+   "source": "https://archive.org/download/SunsetWavesMediumShot/SunsetWavesMediumH264.mp4",
+   "at": 0,
+   "take": 63,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/SunsetWavesMediumShot",
+   "when": "both",
+   "hd": true
+  },
+  {
+   "id": "storm-wall",
+   "group": "sea",
+   "name": {
+    "en": "Waves at the wall",
+    "de": "Wellen an der Mauer",
+    "ru": "Волны у стены"
+   },
+   "source": "https://archive.org/download/WavesCrashingWide/WavesCrashingWideH264.mp4",
+   "at": 0,
+   "take": 78,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/WavesCrashingWide",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "morning-mist",
+   "group": "weather",
+   "name": {
+    "en": "Morning mist",
+    "de": "Morgennebel",
+    "ru": "Утренний туман"
+   },
+   "source": "https://archive.org/download/MorningMistTimeLapse/Morning%20Mist%20H264.mp4",
+   "at": 0,
+   "take": 40,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/MorningMistTimeLapse",
+   "when": "both",
+   "hd": true
+  },
+  {
+   "id": "fog-forest",
+   "group": "weather",
+   "name": {
+    "en": "Fog over the forest",
+    "de": "Nebel über dem Wald",
+    "ru": "Туман над лесом"
+   },
+   "source": "https://archive.org/download/MountainFog/MountainFogH264.mp4",
+   "at": 2,
+   "take": 22,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/MountainFog",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "rain",
+   "group": "weather",
+   "name": {
+    "en": "Slow rain",
+    "de": "Langsamer Regen",
+    "ru": "Медленный дождь"
+   },
+   "source": "https://archive.org/download/FreeStockFootageofRaindrops/Raindrops%20H264.mp4",
+   "at": 0,
+   "take": 58,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/FreeStockFootageofRaindrops",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "rain-window",
+   "group": "weather",
+   "name": {
+    "en": "Rain on the window",
+    "de": "Regen am Fenster",
+    "ru": "Дождь на окне"
+   },
+   "source": "https://archive.org/download/littlecloudcinema_rainyday/rain3.mp4",
+   "at": 0,
+   "take": 29.5,
+   "credit": "Little Cloud Cinema",
+   "terms": "Public domain",
+   "page": "https://archive.org/details/littlecloudcinema_rainyday",
+   "when": "day"
+  },
+  {
+   "id": "drops",
+   "group": "weather",
+   "name": {
+    "en": "Turquoise drops",
+    "de": "Türkise Tropfen",
+    "ru": "Бирюзовые капли"
+   },
+   "source": "https://archive.org/download/Water_01_3820x2160_ProRes422HQ/Water_01_3820x2160_ProRes422HQ.mov",
+   "at": 0,
+   "take": 11.5,
+   "credit": "Frederick Tschernutter",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/Water_01_3820x2160_ProRes422HQ",
+   "when": "day",
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "storm-lake",
+   "group": "woods",
+   "name": {
+    "en": "Lake before the storm",
+    "de": "See vor dem Sturm",
+    "ru": "Озеро перед бурей"
+   },
+   "source": "https://archive.org/download/MorningMountainStormClouds_Free_Footage/Morning%20Storm%20H264.mp4",
+   "at": 0,
+   "take": 29,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/MorningMountainStormClouds_Free_Footage",
+   "when": "both",
+   "hd": true
+  },
+  {
+   "id": "mountain-lake",
+   "group": "woods",
+   "name": {
+    "en": "Clouds over the hills",
+    "de": "Wolken über den Hügeln",
+    "ru": "Облака над холмами"
+   },
+   "source": "https://archive.org/download/EarlyMorningMountainFogStockFootage/Early%20Morning%20Mountain%20Fog%20H264.mp4",
+   "at": 0,
+   "take": 24,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/EarlyMorningMountainFogStockFootage",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "autumn",
+   "group": "woods",
+   "name": {
+    "en": "Autumn leaves",
+    "de": "Herbstlaub",
+    "ru": "Осенние листья"
+   },
+   "source": "https://archive.org/download/Autumn_Leaves_01_1920x1080_ProRes422HQ/Autumn_Leaves_01_3820x2160_ProRes422HQ.mov",
+   "at": 0,
+   "take": 42.5,
+   "credit": "Vincent Wolf",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/Autumn_Leaves_01_1920x1080_ProRes422HQ",
+   "when": "day",
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "sunny-trees",
+   "group": "woods",
+   "name": {
+    "en": "Sun in the trees",
+    "de": "Sonne in den Bäumen",
+    "ru": "Солнце в листве"
+   },
+   "source": "https://archive.org/download/littlecloudcinema_rainyday/rain1.mp4",
+   "at": 0,
+   "take": 29.5,
+   "credit": "Little Cloud Cinema",
+   "terms": "Public domain",
+   "page": "https://archive.org/details/littlecloudcinema_rainyday",
+   "when": "day"
+  },
+  {
+   "id": "forest-lake",
+   "group": "woods",
+   "name": {
+    "en": "Forest lake from above",
+    "de": "Waldsee von oben",
+    "ru": "Лесное озеро сверху"
+   },
+   "source": "https://archive.org/download/RipplesFromAboveCCBYNatureClip_201510/Ripples%20from%20above%20CC-BY%20NatureClip.mp4",
+   "at": 12,
+   "take": 60,
+   "credit": "NatureClip",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/RipplesFromAboveCCBYNatureClip_201510",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "river",
+   "group": "woods",
+   "name": {
+    "en": "River in the plain",
+    "de": "Fluss in der Ebene",
+    "ru": "Река на равнине"
+   },
+   "source": "https://archive.org/download/2-4-k-25-ultra-hd-free-drone-stock-footage/004_4K25%20Ultra%20HD%20Free%20Drone%20Stock%20Footage.mov",
+   "at": 0,
+   "take": 59,
+   "credit": "AeroFlix 4D",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/2-4-k-25-ultra-hd-free-drone-stock-footage",
+   "when": "day",
+   "tone": "eq=contrast=1.18:saturation=1.45:gamma=0.95"
+  },
+  {
+   "id": "green-hills",
+   "group": "land",
+   "name": {
+    "en": "Green hills",
+    "de": "Grüne Hügel",
+    "ru": "Зелёные холмы"
+   },
+   "source": "https://archive.org/download/MeadowAndHillsCCBYNatureclip/Meadow%20and%20Hills%20CC-BY%20Natureclip.MOV",
+   "at": 10,
+   "take": 90,
+   "credit": "NatureClip",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/MeadowAndHillsCCBYNatureclip",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "glacier",
+   "group": "land",
+   "name": {
+    "en": "Clouds on the glacier",
+    "de": "Wolken am Gletscher",
+    "ru": "Облака у ледника"
+   },
+   "source": "https://archive.org/download/Mountain_clouds_01_3820x2160_ProRes422HQ/Mountain_clouds_01_3820x2160_ProRes422HQ.mov",
+   "at": 0,
+   "take": 15.6,
+   "credit": "Frederick Tschernutter",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/Mountain_clouds_01_3820x2160_ProRes422HQ",
+   "when": "day",
+   "slow": 2,
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "jellyfish",
+   "group": "animals",
+   "name": {
+    "en": "Jellyfish",
+    "de": "Quallen",
+    "ru": "Медузы"
+   },
+   "source": "https://archive.org/download/BioluminescentBlueJellyfishesInAnAquarium/Jellyfish%20-%2010480.mp4",
+   "at": 1,
+   "take": 100,
+   "credit": "Luc De Cleir",
+   "terms": "CC0",
+   "page": "https://archive.org/details/BioluminescentBlueJellyfishesInAnAquarium",
+   "when": "night",
+   "hd": true
+  },
+  {
+   "id": "wolves",
+   "group": "animals",
+   "name": {
+    "en": "Two wolves",
+    "de": "Zwei Wölfe",
+    "ru": "Два волка"
+   },
+   "source": "https://archive.org/download/wolf3/Wolf_Pack_01_3820x2160_ProRes422HQ.mov",
+   "at": 0,
+   "take": 15.5,
+   "credit": "Vincent Wolf",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/wolf3",
+   "when": "day",
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "swan",
+   "group": "animals",
+   "name": {
+    "en": "Swan on the lake",
+    "de": "Schwan auf dem See",
+    "ru": "Лебедь на озере"
+   },
+   "source": "https://archive.org/download/SwanLakeCCBYNatureClip/Swan%20Lake%20CC-BY%20NatureClip.mp4",
+   "at": 1,
+   "take": 34,
+   "credit": "NatureClip",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/SwanLakeCCBYNatureClip",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "swan-gold",
+   "group": "animals",
+   "name": {
+    "en": "Swan in the evening sun",
+    "de": "Schwan in der Abendsonne",
+    "ru": "Лебедь на закате"
+   },
+   "source": "https://archive.org/download/FreeSwanStockFootage/Swan%20H264.mp4",
+   "at": 0,
+   "take": 48,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/FreeSwanStockFootage",
+   "when": "day",
+   "hd": true
+  },
+  {
+   "id": "koi",
+   "group": "animals",
+   "name": {
+    "en": "Koi",
+    "de": "Koi",
+    "ru": "Карпы кои"
+   },
+   "source": "https://archive.org/download/4kfreestockfootagegiantcarpfishorangeblackwhite/4k%20free%20stock%20footage%20giant%20carp%20fish%2C%20orange%2C%20black%2C%20white.mp4",
+   "at": 32,
+   "take": 17,
+   "credit": "Mário J.R. Matos",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/4kfreestockfootagegiantcarpfishorangeblackwhite",
+   "when": "night"
+  },
+  {
+   "id": "golden-gate",
+   "group": "city",
+   "name": {
+    "en": "Golden Gate",
+    "de": "Golden Gate",
+    "ru": "Золотые Ворота"
+   },
+   "source": "https://archive.org/download/Golden_Gate_01_2k_ProRes422HQ/Golden_Gate_01_3820x2160_ProRes422HQ.mov",
+   "at": 0,
+   "take": 15.8,
+   "credit": "Frederick Tschernutter",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/Golden_Gate_01_2k_ProRes422HQ",
+   "when": "night",
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "venice",
+   "group": "city",
+   "name": {
+    "en": "Venice at sunset",
+    "de": "Venedig im Abendrot",
+    "ru": "Венеция на закате"
+   },
+   "source": "https://archive.org/download/Venice_SunSet_3820x2160_ProRes422HQ/Venice_SunSet_3820x2160_ProRes422HQ.mov",
+   "at": 0,
+   "take": 9.8,
+   "credit": "Frederick Tschernutter",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/Venice_SunSet_3820x2160_ProRes422HQ",
+   "when": "night",
+   "crop": "iw-32:ih-18"
+  },
+  {
+   "id": "rhine",
+   "group": "city",
+   "name": {
+    "en": "The Rhine in Basel",
+    "de": "Der Rhein in Basel",
+    "ru": "Рейн в Базеле"
+   },
+   "source": "https://archive.org/download/BaselRhineIn4KCCBYNatureClip/Basel%20Rhine%20in%204K%20CC-BY%20NatureClip.mp4",
+   "at": 0,
+   "take": 15,
+   "credit": "NatureClip",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/BaselRhineIn4KCCBYNatureClip",
+   "when": "day"
+  },
+  {
+   "id": "new-york",
+   "group": "city",
+   "name": {
+    "en": "New York at night",
+    "de": "New York bei Nacht",
+    "ru": "Ночной Нью-Йорк"
+   },
+   "source": "https://archive.org/download/NycTrafficTimeLapse/NycTrafficH264.mp4",
+   "at": 0,
+   "take": 8,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/NycTrafficTimeLapse",
+   "when": "night",
+   "hd": true
+  },
+  {
+   "id": "christmas",
+   "group": "lights",
+   "name": {
+    "en": "Christmas lights",
+    "de": "Weihnachtslichter",
+    "ru": "Рождественские огни"
+   },
+   "source": "https://archive.org/download/mariojrmatoschristmaslightsinandoutoffocus/mariojrmatos%20christmas%20lights%20in%20and%20out%20of%20focus.mp4",
+   "at": 571,
+   "take": 60,
+   "credit": "Mário J.R. Matos",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/mariojrmatoschristmaslightsinandoutoffocus",
+   "when": "night"
+  },
+  {
+   "id": "fireworks",
+   "group": "lights",
+   "name": {
+    "en": "Fireworks",
+    "de": "Feuerwerk",
+    "ru": "Салют"
+   },
+   "source": "https://archive.org/download/HdFireworks/FireworksSlowMotionH264.mp4",
+   "at": 0,
+   "take": 63,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/HdFireworks",
+   "when": "night",
+   "hd": true
+  },
+  {
+   "id": "fireplace",
+   "group": "lights",
+   "name": {
+    "en": "Fireplace",
+    "de": "Kaminfeuer",
+    "ru": "Камин"
+   },
+   "source": "https://archive.org/download/FireCUPhotoJPEG/Fire%20CU%20H264.mp4",
+   "at": 0,
+   "take": 78,
+   "credit": "Jeffrey Beach, Beachfront",
+   "terms": "CC BY 3.0",
+   "page": "https://archive.org/details/FireCUPhotoJPEG",
+   "when": "night",
+   "hd": true
+  },
+  {
+   "id": "green-light",
+   "group": "lights",
+   "name": {
+    "en": "Light through leaves",
+    "de": "Licht durch Blätter",
+    "ru": "Свет сквозь листву"
+   },
+   "source": "https://archive.org/download/treebokehballscircles4kmariojrmatosfreestockfootage/Tree%20Bokeh%20Balls%2C%20Circles%204k%20mariojrmatos%20free%20stock%20footage.mp4",
+   "at": 1,
+   "take": 11,
+   "credit": "Mário J.R. Matos",
+   "terms": "CC BY 4.0",
+   "page": "https://archive.org/details/treebokehballscircles4kmariojrmatosfreestockfootage",
+   "when": "day"
   }
  ]
 }

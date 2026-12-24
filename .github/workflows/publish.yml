@@ -1,0 +1,36 @@
+name: publish
+# The site, of every film that is kept in the release "made".
+on:
+  workflow_dispatch:
+    inputs:
+      from: { description: "an older run whose films are to be kept too", default: "" }
+  workflow_call:
+    inputs:
+      from: { type: string, default: "" }
+permissions: { contents: write, actions: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  site:
+    runs-on: ubuntu-24.04
+    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: "${{ github.token }}", FROM: "${{ inputs.from }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -yqq ffmpeg > /dev/null
+          mkdir -p made older && gh release download made -D made
+          if [ -n "$FROM" ]; then
+            gh run download "$FROM" -p 'film-*' -D older
+            for f in older/*/*-2k.mp4; do # made before the smaller second file was: it is made of the larger one
+              id=$(basename "$f" -2k.mp4); [ -f "made/$id.txt" ] && continue
+              ffmpeg -v error -y -i "$f" -vf scale=1920:1080:flags=lanczos -c:v libx264 -preset fast -crf 23 -g 99999 -sc_threshold 0 \
+                -maxrate 6M -bufsize 12M -movflags +faststart "made/$id-1k.mp4" < /dev/null
+              cp older/film-"$id"/{"$id"-4k.mp4,"$id".webp,"$id"-strip.jpg,"$id".txt} made/
+              gh release upload made made/"$id"-4k.mp4 made/"$id"-1k.mp4 made/"$id".webp made/"$id"-strip.jpg made/"$id".txt --clobber
+            done
+          fi
+      - run: ./list.sh
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: pages
+        uses: actions/deploy-pages@v4
