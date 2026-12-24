@@ -1,22 +1,38 @@
 #!/usr/bin/env bash
 # make.sh <id>: one film of sources.json, as out/<id>-4k.mp4 (HEVC), out/<id>-2k.mp4 (H.264), out/<id>.webp, out/<id>.txt.
-# Repeated pictures go out first; one that is slowed gets true pictures in between, 60 a second.
+# One whole picture alone, the first: each further one is seen as a small jerk. Repeated pictures go out first; one that is slowed gets pictures in between, 60 a second, four parts of it side by side.
 set -euo pipefail
-id=$1; mkdir -p out
+id=$1; mkdir -p out part
 get() { jq -r --arg id "$id" ".films[] | select(.id == \$id) | $1" sources.json; }
 src=$(get .source) at=$(get .at) take=$(get .take) slow=$(get '.slow // 1') crop=$(get '.crop // "iw:ih"') tone=$(get '.tone // "null"')
-f="crop=$crop,scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160"
-rate=30
-[ "$(get '.repeats // false')" = true ] && f="$f,mpdecimate=hi=256:lo=128:frac=0.1,setpts=N/30/TB"
-[ "$slow" != 1 ] && rate=60 && f="$f,setpts=$slow*PTS,minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:vsbmc=1:me=epzs"
-ffmpeg -v error -y -ss "$at" -t "$take" -i "$src" -an -vf "$f,$tone,format=yuv420p" -r "$rate" -c:v libx264 -preset ultrafast -crf 8 master.mkv
-ffmpeg -v error -y -i master.mkv -c:v libx265 -preset medium -crf 20 -tag:v hvc1 \
-  -x265-params "log-level=error:keyint=$((rate * 10)):vbv-maxrate=16000:vbv-bufsize=32000" -movflags +faststart "out/$id-4k.mp4"
-ffmpeg -v error -y -i master.mkv -vf "scale=2560:1440:flags=lanczos" -c:v libx264 -preset slow -crf 19 -maxrate 14M -bufsize 28M \
-  -movflags +faststart "out/$id-2k.mp4"
-ffmpeg -v error -y -i master.mkv -frames:v 1 -vf "scale=1280:-1" -c:v libwebp -quality 72 "out/$id.webp"
+size="crop=$crop,scale=3840:2160:force_original_aspect_ratio=increase:flags=lanczos,crop=3840:2160"
+once="mpdecimate=hi=256:lo=128:frac=0.1"; [ "$(get '.repeats // false')" = true ] || once=null
+plain=(-c:v libx264 -preset ultrafast -crf 6 -pix_fmt yuv420p)
+# Its own pictures, each once, counted 30 to a second.
+ffmpeg -v error -y -ss "$at" -t "$take" -i "$src" -an -vf "$size,$once,setpts=N/30/TB" -r 30 "${plain[@]}" own.mkv
+if [ "$slow" = 1 ]; then
+  rate=30; mv own.mkv master.mkv
+else
+  rate=60; n=$(ffprobe -v error -count_packets -show_entries stream=nb_read_packets -of csv=p=0 own.mkv | tr -dc 0-9)
+  # A part is asked for with six pictures more on each side, which it needs to see how things move, and gives its own time alone.
+  for k in 0 1 2 3; do
+    a=$((n * k / 4)) b=$((n * (k + 1) / 4)); from=$((a > 6 ? a - 6 : 0))
+    [ $k = 3 ] && b=$((n - 6))
+    start=$(jq -n "($a - $from) / 30 * $slow") end=$(jq -n "($b - $from) / 30 * $slow")
+    ffmpeg -v error -y -i own.mkv -vf "select='between(n,$from,$((b + 6)))',setpts=N/30*$slow/TB,minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:vsbmc=1:me=epzs,trim=start=$start:end=$end,setpts=PTS-STARTPTS" \
+      -r 60 "${plain[@]}" "part/$k.mkv" &
+  done
+  wait
+  printf "file '%s'\n" "$PWD"/part/{0,1,2,3}.mkv > part/list
+  ffmpeg -v error -y -f concat -safe 0 -i part/list -c copy master.mkv
+fi
+ffmpeg -v error -y -i master.mkv -vf "$tone,format=yuv420p" -r $rate -c:v libx265 -preset fast -crf 20 -tag:v hvc1 \
+  -x265-params "log-level=error:keyint=-1:scenecut=0:vbv-maxrate=16000:vbv-bufsize=32000" -movflags +faststart "out/$id-4k.mp4"
+ffmpeg -v error -y -i master.mkv -vf "$tone,scale=2560:1440:flags=lanczos,format=yuv420p" -r $rate -c:v libx264 -preset medium -crf 19 \
+  -g 99999 -sc_threshold 0 -maxrate 14M -bufsize 28M -movflags +faststart "out/$id-2k.mp4"
+ffmpeg -v error -y -i "out/$id-2k.mp4" -frames:v 1 -vf "scale=1280:-1" -c:v libwebp -quality 72 "out/$id.webp"
 long=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$id-2k.mp4")
-ffmpeg -v error -y -i master.mkv -vf "fps=8/$long,scale=400:-1,tile=8x1" -frames:v 1 "out/$id-strip.jpg"
+ffmpeg -v error -y -i "out/$id-2k.mp4" -vf "fps=8/$long,scale=400:-1,tile=8x1" -frames:v 1 "out/$id-strip.jpg"
 # How much each picture differs from the one before: a repeated one shows as the least, a cut as the most.
 move=$(ffmpeg -v error -i "out/$id-2k.mp4" -vf "scale=640:-1,tblend=all_mode=difference,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-" -f null - |
   grep YAVG | cut -d= -f2 | sort -n | awk '{a[NR]=$1} END{printf "least %s, tenth %s, middle %s, most %s", a[1], a[int(NR/10)+1], a[int(NR/2)], a[NR]}')

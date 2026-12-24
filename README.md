@@ -9,6 +9,7 @@ The background films of the 021 Airport, streamed from https://021is.github.io/a
   (jsc2022m000172), "Earth in 4K, Expeditions 67 and 68" (jsc2023m000111). [NASA media guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/):
   generally not subject to copyright in the United States. NASA does not endorse the Airport.
 - **ESO** (European Southern Observatory), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): "Milky Way revealed" (uhd_yb_paranal_01) and
-  "Sunset at Paranal Observatory" (pao-sunsetclouds), both ESO/B. Tafreshi. Changed by us: cut, slowed, the sunset's colours calmed. ESO does not
+  "Sunset at Paranal Observatory" (pao-sunsetclouds), both ESO/B. Tafreshi; "Front-row view of the Universe" (uhd-cm-alma-pan2), ESO/C. Malin; "ESO Ultra HD
+  Time-lapse Compilation" (uhd_timelapse_compil), ESO/Y. Beletsky (LCO), C. Malin, B. Tafreshi. Changed by us: cut, slowed, the sunset's colours calmed. ESO does not
   endorse the Airport.
 - Every film is changed by us: cut, sound and black bars taken off. Each keeps the terms of its source; nothing here gives other rights to it.

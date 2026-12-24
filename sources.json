@@ -15,6 +15,14 @@
     "de": "Himmel und Sterne",
     "ru": "Небо и звёзды"
    }
+  },
+  {
+   "id": "land",
+   "name": {
+    "en": "Desert and mountains",
+    "de": "Wüste und Berge",
+    "ru": "Пустыня и горы"
+   }
   }
  ],
  "films": [
@@ -224,6 +232,108 @@
    "terms": "CC BY 4.0",
    "page": "https://www.eso.org/public/videos/pao-sunsetclouds/",
    "when": "night"
+  },
+  {
+   "id": "atacama",
+   "group": "land",
+   "when": "day",
+   "name": {
+    "en": "Atacama by day",
+    "de": "Atacama am Tag",
+    "ru": "Атакама днём"
+   },
+   "source": "https://cdn.eso.org/videos/ultra_hd/uhd-cm-alma-pan2.mp4",
+   "at": 0,
+   "take": 17,
+   "slow": 3,
+   "credit": "ESO/C. Malin",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/uhd-cm-alma-pan2/"
+  },
+  {
+   "id": "dawn",
+   "group": "land",
+   "when": "day",
+   "name": {
+    "en": "Desert dawn",
+    "de": "Morgen in der Wüste",
+    "ru": "Рассвет в пустыне"
+   },
+   "source": "https://cdn.eso.org/videos/ultra_hd/uhd-cm-alma-pan2.mp4",
+   "at": 80.5,
+   "take": 17,
+   "slow": 3,
+   "credit": "ESO/C. Malin",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/uhd-cm-alma-pan2/"
+  },
+  {
+   "id": "desertstars",
+   "group": "land",
+   "when": "night",
+   "name": {
+    "en": "Stars over the desert",
+    "de": "Sterne über der Wüste",
+    "ru": "Звёзды над пустыней"
+   },
+   "source": "https://cdn.eso.org/videos/ultra_hd/uhd-cm-alma-pan2.mp4",
+   "at": 28.5,
+   "take": 17,
+   "slow": 3,
+   "credit": "ESO/C. Malin",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/uhd-cm-alma-pan2/"
+  },
+  {
+   "id": "golden",
+   "group": "land",
+   "when": "day",
+   "name": {
+    "en": "Golden evening",
+    "de": "Goldener Abend",
+    "ru": "Золотой вечер"
+   },
+   "source": "https://cdn2.eso.org/videos/ultra_hd/uhd_timelapse_compil.mp4",
+   "at": 140.5,
+   "take": 16,
+   "slow": 3,
+   "credit": "ESO/Y. Beletsky, C. Malin, B. Tafreshi",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/uhd_timelapse_compil/"
+  },
+  {
+   "id": "moonrise",
+   "group": "land",
+   "when": "night",
+   "name": {
+    "en": "Moonrise",
+    "de": "Mondaufgang",
+    "ru": "Восход луны"
+   },
+   "source": "https://cdn2.eso.org/videos/ultra_hd/uhd_timelapse_compil.mp4",
+   "at": 414,
+   "take": 7,
+   "slow": 7,
+   "credit": "ESO/Y. Beletsky, C. Malin, B. Tafreshi",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/uhd_timelapse_compil/"
+  },
+  {
+   "id": "dusk",
+   "group": "land",
+   "when": "night",
+   "name": {
+    "en": "Dusk",
+    "de": "Dämmerung",
+    "ru": "Сумерки"
+   },
+   "source": "https://cdn2.eso.org/videos/ultra_hd/uhd_timelapse_compil.mp4",
+   "at": 436,
+   "take": 24,
+   "slow": 2,
+   "credit": "ESO/Y. Beletsky, C. Malin, B. Tafreshi",
+   "terms": "CC BY 4.0",
+   "page": "https://www.eso.org/public/videos/uhd_timelapse_compil/"
   }
  ]
 }
