@@ -20,7 +20,7 @@ jobs:
         run: |
           gh release view made > /dev/null 2>&1 || gh release create made --title "The films as made" --notes "Each film of sources.json as make.sh made it; the site is built of these."
           kept=$(gh release view made --json assets --jq '[.assets[].name | select(endswith(".txt")) | rtrimstr(".txt")]')
-          echo "ids=$(jq -c --argjson kept "$kept" --arg ids "$IDS" '[.films[].id] | if $ids != "" then map(select(. as $i | $ids | split(" ") | index($i))) else . - $kept end' sources.json)" | tee -a "$GITHUB_OUTPUT"
+          echo "ids=$(jq -c --argjson kept "$kept" --arg ids "$IDS" '(.first + ([.films[].id] - .first)) | if $ids != "" then map(select(. as $i | $ids | split(" ") | index($i))) else . - $kept end' sources.json)" | tee -a "$GITHUB_OUTPUT"
   make:
     needs: names
     if: ${{ needs.names.outputs.ids != '[]' }}

@@ -23,8 +23,8 @@ jobs:
             gh run download "$FROM" -p 'film-*' -D older
             for f in older/*/*-2k.mp4; do # made before the smaller second file was: it is made of the larger one
               id=$(basename "$f" -2k.mp4); [ -f "made/$id.txt" ] && continue
-              ffmpeg -v error -y -i "$f" -vf scale=1920:1080:flags=lanczos -c:v libx264 -preset fast -crf 23 -g 99999 -sc_threshold 0 \
-                -maxrate 6M -bufsize 12M -movflags +faststart "made/$id-1k.mp4" < /dev/null
+              ffmpeg -v error -y -i "$f" -vf scale=1920:1080:flags=lanczos -c:v libx264 -preset medium -crf 26 -g 99999 -sc_threshold 0 \
+                -maxrate 3500k -bufsize 14M -movflags +faststart "made/$id-1k.mp4" < /dev/null
               cp older/film-"$id"/{"$id"-4k.mp4,"$id".webp,"$id"-strip.jpg,"$id".txt} made/
               gh release upload made made/"$id"-4k.mp4 made/"$id"-1k.mp4 made/"$id".webp made/"$id"-strip.jpg made/"$id".txt --clobber
             done

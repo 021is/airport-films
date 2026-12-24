@@ -3,8 +3,8 @@
 The background films of the 021 Airport, streamed from https://021is.github.io/airport-films/ and listed there in `films.json`.
 
 - `sources.json` names each film: where it is from, which part, its credit and terms. The workflow `films`, started by hand, makes those that are not
-  kept yet on GitHub's own machines (`make.sh`): repeated pictures out, slowed ones filled with pictures in between, no sound, 50 seconds at the most,
-  in HEVC (3840x2160, or 1920x1080 where the source is no 4K) and in H.264 1920x1080. Each is kept in the release `made`; `publish` builds the site of it (`list.sh`).
+  kept yet on GitHub's own machines (`make.sh`): repeated pictures out, slowed ones filled with pictures in between, no sound, 40 seconds at the most,
+  in HEVC 3840x2160 where the source is 4K, and in H.264 1920x1080. A site holds 1 GB: `first` says which films go in first. Each is kept in the release `made`; `publish` builds the site of it (`list.sh`).
 - **NASA** (Johnson Space Center): "4K Earth Views Extended Cut for Earth Day 2021" (jsc2021m000138), "Earth in 4K, Expedition 65"
   (jsc2022m000172), "Earth in 4K, Expeditions 67 and 68" (jsc2023m000111). [NASA media guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/):
   generally not subject to copyright in the United States. NASA does not endorse the Airport.
