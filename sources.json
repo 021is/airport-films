@@ -184,7 +184,7 @@
    "credit": "NASA",
    "terms": "Public domain",
    "page": "https://images.nasa.gov/details/jsc2023m000111",
-   "when": "day"
+   "repeats": true, "when": "day"
   },
   {
    "id": "islands",
@@ -201,7 +201,7 @@
    "credit": "NASA",
    "terms": "Public domain",
    "page": "https://images.nasa.gov/details/jsc2023m000111",
-   "when": "day"
+   "repeats": true, "when": "day"
   },
   {
    "id": "cyclone",
@@ -235,7 +235,7 @@
    "credit": "NASA",
    "terms": "Public domain",
    "page": "https://images.nasa.gov/details/jsc2023m000111",
-   "when": "night"
+   "repeats": true, "when": "night"
   },
   {
    "id": "nile",
@@ -252,7 +252,7 @@
    "credit": "NASA",
    "terms": "Public domain",
    "page": "https://images.nasa.gov/details/jsc2023m000111",
-   "when": "night"
+   "repeats": true, "when": "night"
   },
   {
    "id": "aurora",

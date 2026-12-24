@@ -4,7 +4,15 @@
 set -euo pipefail
 mkdir -p site && cp README.md site/
 # The best first (first), then the others, as long as they fit: GitHub Pages serves 1 GB a site at the most.
-most=960000000 used=0
+# A heavy film is cut to a shorter loop, its pictures as they are: both files together at most each bytes, but never under least seconds.
+most=960000000 used=0 each=17000000 least=16
+shorten() { # shorten <id>: the loop as long as it may be, in the place of the whole one
+  local long bytes f; long=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "made/$1-1k.mp4"); bytes=$(cat "made/$1"-?k.mp4 | wc -c)
+  long=$(jq -n "[$long, ([$least, $long * $each / $bytes] | max)] | if .[1] < .[0] - 1 then .[1] else 0 end"); [ "$long" != 0 ] || return 0
+  for f in "made/$1"-?k.mp4; do
+    ffmpeg -v error -y -i "$f" -t "$long" -c copy -movflags +faststart cut.mp4 < /dev/null && mv cut.mp4 "$f"
+  done
+}
 jq -c '.first as $f | [$f[] as $i | .films[] | select(.id == $i)] + [.films[] | select(.id as $i | $f | index($i) | not)] | .[]' sources.json > order.txt
 while read -r film; do
   id=$(jq -r .id <<<"$film")
@@ -13,7 +21,7 @@ while read -r film; do
   whole=$(ffprobe -v error -select_streams v -show_entries packet=flags -of csv=p=0 "made/$id-1k.mp4" | grep -c K)
   still=$(sed -E 's/.*tenth ([0-9.]+), middle ([0-9.]+).*/\1 \2/' "made/$id.txt" | awk '{print ($1 < $2 / 10) ? "yes" : "no"}')
   if [ "$whole" != 1 ] || [ "$still" = yes ]; then echo "::error::$id stutters: $whole whole pictures, frozen: $still" >&2; continue; fi
-  size=$(cat "made/$id"-?k.mp4 "made/$id.webp" | wc -c)
+  shorten "$id"; size=$(cat "made/$id"-?k.mp4 "made/$id.webp" | wc -c)
   if [ $((used + size)) -gt $most ]; then echo "::notice::$id has no room: $((size / 1000000)) MB" >&2; continue; fi
   used=$((used + size)) files='[]'
   still="$id-$(sha256sum "made/$id.webp" | cut -c1-8).webp"; cp "made/$id.webp" "site/$still"
